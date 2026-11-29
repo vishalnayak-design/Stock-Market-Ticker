@@ -132332,3 +132332,72 @@
 2026-11-28 15:46:08,333 - INFO - Analysis Complete. Updating Portfolio History...
 2026-11-28 15:46:08,344 - WARNING - Telegram not configured.
 2026-11-28 15:46:09,120 - INFO - Syncing to GitHub...
+2026-11-29 15:46:47,335 - INFO - Logging Initialized. Writing to: /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/app_activity.log
+2026-11-29 15:46:47,338 - INFO - DataIngestor v2: Session Removed (Fix Verified)
+2026-11-29 15:46:47,356 - INFO - Starting Daily Analysis Pipeline...
+2026-11-29 15:46:47,356 - INFO - Mode: Fetch Only
+2026-11-29 15:46:47,356 - INFO - Starting Data Download & Basic Scan...
+2026-11-29 15:46:47,356 - INFO - Starting Analysis...
+2026-11-29 15:46:47,357 - INFO - Attempting to fetch via nsepython...
+2026-11-29 15:46:47,357 - WARNING - nsepython fetch failed: No module named 'nsepython'
+2026-11-29 15:46:47,357 - INFO - Attempting direct CSV download...
+2026-11-29 15:46:48,843 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/equity_master.csv
+2026-11-29 15:46:48,843 - INFO - Direct download fetched 2636 stocks.
+2026-11-29 15:46:48,845 - INFO - Found existing analysis file. Resuming...
+2026-11-29 15:46:48,864 - INFO - Already processed 2633 stocks.
+2026-11-29 15:46:48,866 - INFO - Scanning 65 remaining stocks (Parallel Mode)...
+2026-11-29 15:46:52,175 - INFO - [10/65] Processed in this batch... Total: 2633
+2026-11-29 15:46:52,211 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:46:55,519 - INFO - [20/65] Processed in this batch... Total: 2633
+2026-11-29 15:46:55,568 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:46:58,241 - INFO - [30/65] Processed in this batch... Total: 2633
+2026-11-29 15:46:58,290 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:00,764 - INFO - [40/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:00,788 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:03,278 - INFO - [50/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:03,303 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:05,865 - INFO - [60/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:05,914 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:07,118 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:07,120 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/recommendations.csv
+2026-11-29 15:47:07,144 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:09,061 - INFO - Logging Initialized. Writing to: /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/app_activity.log
+2026-11-29 15:47:09,064 - INFO - DataIngestor v2: Session Removed (Fix Verified)
+2026-11-29 15:47:09,082 - INFO - Starting Daily Analysis Pipeline...
+2026-11-29 15:47:09,082 - INFO - Mode: Analysis Only
+2026-11-29 15:47:09,082 - INFO - Starting Analysis...
+2026-11-29 15:47:09,082 - INFO - Attempting to fetch via nsepython...
+2026-11-29 15:47:09,082 - WARNING - nsepython fetch failed: No module named 'nsepython'
+2026-11-29 15:47:09,082 - INFO - Attempting direct CSV download...
+2026-11-29 15:47:09,739 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/equity_master.csv
+2026-11-29 15:47:09,740 - INFO - Direct download fetched 2636 stocks.
+2026-11-29 15:47:09,741 - INFO - Found existing analysis file. Resuming...
+2026-11-29 15:47:09,760 - INFO - Already processed 2633 stocks.
+2026-11-29 15:47:09,761 - INFO - Scanning 65 remaining stocks (Parallel Mode)...
+2026-11-29 15:47:12,200 - INFO - [10/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:12,228 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:14,418 - INFO - [20/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:14,456 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:16,562 - INFO - [30/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:16,588 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:18,567 - INFO - [40/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:18,620 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:20,696 - INFO - [50/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:20,730 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:22,728 - INFO - [60/65] Processed in this batch... Total: 2633
+2026-11-29 15:47:22,752 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:23,826 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:23,827 - INFO - Running Forecasting on Top 20...
+2026-11-29 15:47:31,617 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/recommendations.csv
+2026-11-29 15:47:31,643 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-11-29 15:47:31,659 - INFO - DEBUG: full_df columns: ['Ticker', 'Name', 'Sector', 'Industry', 'Close', 'Final_Score', 'Tech_Score', 'Fund_Score', 'Sent_Score', 'Pre_Score', 'Forecast_Score', 'Intrinsic_Value', 'Margin_Safety', 'PE_Ratio', 'ROE', 'Debt_to_Equity', 'PEG_Ratio', 'Market_Cap', 'Div_Yield', 'ROCE', 'OPM', 'FreeCashFlow', 'SalesGrowth3Y', 'ProfitGrowth3Y', 'QtrSalesGrowth', 'QtrProfitGrowth', 'Reason']
+2026-11-29 15:47:31,659 - INFO - Running Big Bets (Medium Term) Strategy...
+2026-11-29 15:47:31,979 - WARNING - ⚠️ Missing Data Warning: The following columns were not found in your data. The model assumed 0/Neutral for them.
+2026-11-29 15:47:31,980 - WARNING -   - SalesGrowth3Y
+2026-11-29 15:47:31,980 - WARNING - Please add these columns to your CSV for better accuracy.
+2026-11-29 15:47:31,980 - INFO - Big Bets: Found 3 recommendations.
+2026-11-29 15:47:31,980 - INFO - Saved Big Bets to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/big_bets_results.csv
+2026-11-29 15:47:32,065 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/daily_snapshots/recommendations_2026-11-29.csv
+2026-11-29 15:47:32,065 - INFO - Analysis Complete. Updating Portfolio History...
+2026-11-29 15:47:32,077 - WARNING - Telegram not configured.
+2026-11-29 15:47:32,247 - INFO - Syncing to GitHub...
