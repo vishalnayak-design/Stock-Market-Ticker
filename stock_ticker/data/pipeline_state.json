@@ -1,9 +1,9 @@
 {
     "status": "COMPLETED",
     "stage": "MODEL",
-    "last_heartbeat": 1796067530.7343252,
-    "total_scanned": 2637,
-    "pid": 2323,
+    "last_heartbeat": 1796181650.1868498,
+    "total_scanned": 2644,
+    "pid": 2379,
     "flags": {
         "fetch_complete": true,
         "model_complete": true,
