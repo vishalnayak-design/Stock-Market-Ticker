@@ -133073,3 +133073,88 @@
 2026-12-09 21:31:48,793 - INFO - Analysis Complete. Updating Portfolio History...
 2026-12-09 21:31:48,802 - WARNING - Telegram not configured.
 2026-12-09 21:31:49,439 - INFO - Syncing to GitHub...
+2026-12-10 23:19:34,387 - INFO - Logging Initialized. Writing to: /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/app_activity.log
+2026-12-10 23:19:34,389 - INFO - DataIngestor v2: Session Removed (Fix Verified)
+2026-12-10 23:19:34,405 - INFO - Starting Daily Analysis Pipeline...
+2026-12-10 23:19:34,405 - INFO - Mode: Fetch Only
+2026-12-10 23:19:34,408 - INFO - Starting Data Download & Basic Scan...
+2026-12-10 23:19:34,408 - INFO - Starting Analysis...
+2026-12-10 23:19:34,408 - INFO - Attempting to fetch via nsepython...
+2026-12-10 23:19:34,408 - WARNING - nsepython fetch failed: No module named 'nsepython'
+2026-12-10 23:19:34,408 - INFO - Attempting direct CSV download...
+2026-12-10 23:19:35,540 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/equity_master.csv
+2026-12-10 23:19:35,540 - INFO - Direct download fetched 2648 stocks.
+2026-12-10 23:19:35,542 - INFO - Found existing analysis file. Resuming...
+2026-12-10 23:19:35,554 - INFO - Already processed 2654 stocks.
+2026-12-10 23:19:35,555 - INFO - Scanning 57 remaining stocks (Parallel Mode)...
+2026-12-10 23:19:38,740 - INFO - [10/57] Processed in this batch... Total: 2654
+2026-12-10 23:19:38,760 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:19:42,762 - INFO - [20/57] Processed in this batch... Total: 2654
+2026-12-10 23:19:42,778 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:19:48,106 - INFO - [30/57] Processed in this batch... Total: 2654
+2026-12-10 23:19:48,124 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:19:50,357 - INFO - [40/57] Processed in this batch... Total: 2654
+2026-12-10 23:19:50,374 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:19:53,886 - INFO - [50/57] Processed in this batch... Total: 2654
+2026-12-10 23:19:53,903 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:19:59,283 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:19:59,284 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/recommendations.csv
+2026-12-10 23:19:59,302 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:00,630 - INFO - Logging Initialized. Writing to: /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/app_activity.log
+2026-12-10 23:20:00,633 - INFO - DataIngestor v2: Session Removed (Fix Verified)
+2026-12-10 23:20:00,645 - INFO - Starting Daily Analysis Pipeline...
+2026-12-10 23:20:00,645 - INFO - Mode: Analysis Only
+2026-12-10 23:20:00,645 - INFO - Starting Analysis...
+2026-12-10 23:20:00,645 - INFO - Attempting to fetch via nsepython...
+2026-12-10 23:20:00,645 - WARNING - nsepython fetch failed: No module named 'nsepython'
+2026-12-10 23:20:00,645 - INFO - Attempting direct CSV download...
+2026-12-10 23:20:01,083 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/equity_master.csv
+2026-12-10 23:20:01,083 - INFO - Direct download fetched 2648 stocks.
+2026-12-10 23:20:01,085 - INFO - Found existing analysis file. Resuming...
+2026-12-10 23:20:01,098 - INFO - Already processed 2654 stocks.
+2026-12-10 23:20:01,098 - INFO - Scanning 57 remaining stocks (Parallel Mode)...
+2026-12-10 23:20:04,246 - INFO - [10/57] Processed in this batch... Total: 2654
+2026-12-10 23:20:04,263 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:06,441 - INFO - [20/57] Processed in this batch... Total: 2654
+2026-12-10 23:20:06,458 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:10,502 - INFO - [30/57] Processed in this batch... Total: 2654
+2026-12-10 23:20:10,518 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:13,197 - INFO - [40/57] Processed in this batch... Total: 2654
+2026-12-10 23:20:13,214 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:15,542 - INFO - [50/57] Processed in this batch... Total: 2654
+2026-12-10 23:20:15,559 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:23,026 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:23,027 - INFO - Running Forecasting on Top 20...
+2026-12-10 23:20:23,197 - ERROR - Prediction error: Input y contains NaN.
+2026-12-10 23:20:23,359 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:23,502 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:23,694 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:23,878 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:24,203 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:24,378 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:24,539 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:24,682 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:24,882 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:25,070 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:25,214 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:25,337 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:25,490 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:25,636 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:25,776 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:25,930 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:26,138 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:26,311 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:26,460 - ERROR - Prediction error: This RandomForestRegressor instance is not fitted yet. Call 'fit' with appropriate arguments before using this estimator.
+2026-12-10 23:20:26,462 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/recommendations.csv
+2026-12-10 23:20:26,480 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/full_analysis.csv
+2026-12-10 23:20:26,491 - INFO - DEBUG: full_df columns: ['Ticker', 'Name', 'Sector', 'Industry', 'Close', 'Final_Score', 'Tech_Score', 'Fund_Score', 'Sent_Score', 'Pre_Score', 'Forecast_Score', 'Intrinsic_Value', 'Margin_Safety', 'PE_Ratio', 'ROE', 'Debt_to_Equity', 'PEG_Ratio', 'Market_Cap', 'Div_Yield', 'ROCE', 'OPM', 'FreeCashFlow', 'SalesGrowth3Y', 'ProfitGrowth3Y', 'QtrSalesGrowth', 'QtrProfitGrowth', 'Reason']
+2026-12-10 23:20:26,491 - INFO - Running Big Bets (Medium Term) Strategy...
+2026-12-10 23:20:26,697 - WARNING - ⚠️ Missing Data Warning: The following columns were not found in your data. The model assumed 0/Neutral for them.
+2026-12-10 23:20:26,697 - WARNING -   - SalesGrowth3Y
+2026-12-10 23:20:26,697 - WARNING - Please add these columns to your CSV for better accuracy.
+2026-12-10 23:20:26,697 - INFO - Big Bets: Found 3 recommendations.
+2026-12-10 23:20:26,697 - INFO - Saved Big Bets to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/big_bets_results.csv
+2026-12-10 23:20:26,746 - INFO - Saved data to /home/runner/work/Stock-Market-Ticker/Stock-Market-Ticker/stock_ticker/data/daily_snapshots/recommendations_2026-12-10.csv
+2026-12-10 23:20:26,746 - INFO - Analysis Complete. Updating Portfolio History...
+2026-12-10 23:20:26,754 - WARNING - Telegram not configured.
+2026-12-10 23:20:27,289 - INFO - Syncing to GitHub...
